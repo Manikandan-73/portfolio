@@ -1,0 +1,12 @@
+# OneDrive unhydrated placeholders and template files
+CUSTOMIZATION.md
+QUICK_START.md
+SPECIFICATIONS.md
+accessibility.html
+setup.bat
+setup.sh
+styles.css
+.dist/
+img/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manikandan B — B.Tech IT (Class of 2028) & Full Stack AI Developer. Specializing in data structures, algorithms, multi-threaded systems, and secure application infrastructure.">
+  <meta name="author" content="Manikandan B">
+  <meta property="og:title" content="Manikandan B — Full Stack AI Developer & Systems Engineer">
+  <meta property="og:description" content="Portfolio of Manikandan B: B.Tech IT student at KPRIET specializing in multi-threaded programming, high-concurrency systems, and Gemini AI platforms.">
+  <title>Manikandan B — Full Stack AI Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom cursor (desktop only) -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Page load curtain -->
+  <div class="curtain" id="curtain" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════ NAV ═══════════════════════════ -->
+  <header class="site-header" role="banner">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#home" class="nav-logo" aria-label="Manikandan B - Home">
+        <span class="nav-logo-inner">M</span>
+      </a>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li class="nav-divider" aria-hidden="true"></li>
+        <li><a href="#contact" class="nav-link say-hi">Say hi ↗</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+    <section class="hero" id="home" aria-label="Introduction">
+
+      <!-- Grain texture overlay -->
+      <div class="grain" aria-hidden="true"></div>
+
+      <!-- Soft abstract background shape -->
+      <div class="hero-blob" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <p class="hero-eyebrow reveal-line">Full Stack · AI Developer · B.Tech IT '28</p>
+
+        <h1 class="hero-title">
+          <span class="hero-line reveal-word">I build things</span>
+          <span class="hero-line reveal-word italic-accent">that think.</span>
+        </h1>
+
+        <p class="hero-sub reveal-fade">
+          B.Tech Information Technology student at KPRIET specializing in data structures, algorithms, and multi-threaded systems. Proven track record in designing secure application infrastructure and full-stack AI solutions.<br>
+          Based in Coimbatore, India.
+        </p>
+
+        <div class="hero-cta reveal-fade">
+          <a href="#projects" class="btn-primary magnetic">See my work</a>
+          <a href="#experience" class="btn-ghost magnetic">View credentials</a>
+          <a href="#contact" class="btn-ghost magnetic">Let's talk</a>
+          <a href="https://github.com/Manikandan-73" target="_blank" rel="noopener noreferrer" class="btn-ghost hero-github-pill magnetic" aria-label="GitHub Profile">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span class="scroll-line"></span>
+        <span class="scroll-text">scroll</span>
+      </div>
+
+    </section>
+
+    <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+    <section class="section about-section" id="about" aria-label="About me">
+      <div class="container">
+
+        <div class="about-grid">
+
+          <div class="about-text">
+            <p class="section-label reveal-up">About</p>
+            <h2 class="about-heading reveal-up">
+              Engineering with<br>
+              <em>rigor</em>, precision<br>
+              and intent.
+            </h2>
+            <div class="about-body reveal-up">
+              <p>
+                I'm <strong>Manikandan B</strong> — an Information Technology undergraduate at <strong>KPR Institute of Engineering and Technology</strong> (Class of 2028, CGPA 8.45). I specialize in core data structures, algorithms, and multi-threaded systems development.
+              </p>
+              <p>
+                My passion lies in architecting secure application backends and high-performance full-stack solutions. Whether resolving critical race conditions in IoT telemetry services during my software internship at SGVL, enforcing ACID consistency with row-level locks in fintech payment engines (PayBuddy), or deploying Google Gemini AI platforms with Firestore tenant isolation (BizPilot), I ground my projects in rock-solid computer science fundamentals.
+              </p>
+              <p>
+                I actively hone my problem-solving skills across LeetCode, HackerRank, and CodeChef, and build competition-grade systems in 24-hour hackathons.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-aside reveal-up">
+            <div class="photo-placeholder" aria-label="Profile photo of Manikandan">
+              <img src="profile_bg.png" alt="Manikandan B" class="about-photo" loading="lazy">
+              <div class="photo-frame" aria-hidden="true"></div>
+            </div>
+
+            <div class="currently-into">
+              <p class="into-label">Focus Areas</p>
+              <ul class="into-list" role="list">
+                <li>⚡ &nbsp;Multi-threaded programming & concurrency control</li>
+                <li>🤖 &nbsp;Google Gemini AI financial intelligence & agents</li>
+                <li>🔒 &nbsp;Data integrity, ACID transactions & row-level locking</li>
+                <li>🏆 &nbsp;Algorithmic problem solving & hackathon builds</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ EXPERIENCE & EDUCATION ═══════════════════════════ -->
+    <section class="section experience-section" id="experience" aria-label="Experience and Education">
+      <div class="container">
+
+        <div class="section-header reveal-up">
+          <p class="section-label">Credentials</p>
+          <h2 class="section-title">Experience & Education</h2>
+          <p class="section-subtitle">Academic foundations in core computer science paired with software engineering internship and hackathon achievements.</p>
+        </div>
+
+        <div class="experience-grid">
+
+          <!-- Left Column: Work Experience & Hackathons -->
+          <div class="experience-col reveal-up">
+            <h3 class="col-heading"><span class="col-icon" aria-hidden="true">💼</span> Experience & Hackathons</h3>
+
+            <!-- SGVL Internship -->
+            <div class="timeline-card">
+              <div class="card-top">
+                <span class="card-role">Software Intern</span>
+                <span class="card-date">Dec 2025 – Jan 2026</span>
+              </div>
+              <h4 class="card-org">SGVL</h4>
+              <ul class="card-bullets">
+                <li>Architected backend modules for an IoT-EdTech platform, implementing clean object-oriented design patterns to manage real-time device telemetry data.</li>
+                <li>Debugged and eliminated critical race conditions during concurrent server connections, improving system deployment reliability by 15%.</li>
+              </ul>
+              <div class="card-tags">
+                <span class="tag">Backend Modules</span>
+                <span class="tag">Concurrency</span>
+                <span class="tag">Race Conditions</span>
+                <span class="tag">IoT Telemetry</span>
+                <span class="tag">OOP</span>
+              </div>
+            </div>
+
+            <!-- TRIXATHON '25 -->
+            <div class="timeline-card">
+              <div class="card-top">
+                <span class="card-role">TRIXATHON '25 Participant</span>
+                <span class="card-date">Sengunthar College</span>
+              </div>
+              <h4 class="card-org">NIST SP 800-88 Data Sanitization Tool</h4>
+              <ul class="card-bullets">
+                <li>Developed a cross-platform, production-ready data wiping tool compliant with NIST SP 800-88 standards for HDDs, SSDs, and NVMe storage drives.</li>
+                <li>Implemented tamper-proof QR certification generation for verifiable cryptographic proof of media sanitization.</li>
+              </ul>
+              <div class="card-tags">
+                <span class="tag">NIST SP 800-88</span>
+                <span class="tag">Data Sanitization</span>
+                <span class="tag">QR Certification</span>
+                <span class="tag">Hardware Security</span>
+              </div>
+            </div>
+
+            <!-- BIT Hackathon -->
+            <div class="timeline-card">
+              <div class="card-top">
+                <span class="card-role">BIT Hackathon Participant</span>
+                <span class="card-date">Bannari Amman Institute</span>
+              </div>
+              <h4 class="card-org">Career AI Advisory Chatbot</h4>
+              <ul class="card-bullets">
+                <li>Built an AI chatbot from scratch during a 24-hour sprint, serving 20+ student testers with interactive skill assessment modules.</li>
+                <li>Achieved 85% user satisfaction accuracy on career roadmap and suggestion generation.</li>
+              </ul>
+              <div class="card-tags">
+                <span class="tag">24-Hr Hackathon</span>
+                <span class="tag">AI Chatbot</span>
+                <span class="tag">85% Accuracy</span>
+                <span class="tag">Student Testing</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right Column: Education & Coding Profiles -->
+          <div class="experience-col reveal-up">
+            <h3 class="col-heading"><span class="col-icon" aria-hidden="true">🎓</span> Education & Profiles</h3>
+
+            <!-- KPR College -->
+            <div class="timeline-card">
+              <div class="card-top">
+                <span class="card-role">B.Tech in Information Technology</span>
+                <span class="card-date">2024 – 2028</span>
+              </div>
+              <h4 class="card-org">KPR Institute of Engineering and Technology</h4>
+              <p class="card-location">Coimbatore, India</p>
+              <div class="card-metric">
+                <span class="metric-badge">Current CGPA: 8.45</span>
+                <span class="metric-note">Specializing in DSA & multi-threaded systems</span>
+              </div>
+            </div>
+
+            <!-- Schooling -->
+            <div class="timeline-card">
+              <div class="card-top">
+                <span class="card-role">Higher Secondary Education</span>
+                <span class="card-date">Graduated</span>
+              </div>
+              <h4 class="card-org">Jayarani Matric Higher Secondary School</h4>
+              <div class="card-scores">
+                <div class="score-pill">
+                  <span class="score-label">Higher Secondary (12th)</span>
+                  <span class="score-val">96%</span>
+                </div>
+                <div class="score-pill">
+                  <span class="score-label">Senior Secondary (10th)</span>
+                  <span class="score-val">91%</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Coding Profiles Card -->
+            <div class="timeline-card coding-profiles-card">
+              <div class="card-top">
+                <span class="card-role">Coding Profiles</span>
+                <span class="card-date">Continuous Practice</span>
+              </div>
+              <h4 class="card-org">Algorithmic Problem Solving</h4>
+              <p class="card-desc">Active practice focusing on data structures, complexity analysis, dynamic programming, and systems design.</p>
+              <div class="coding-chips">
+                <span class="coding-chip">
+                  <span class="coding-icon">⚡</span> LeetCode
+                </span>
+                <span class="coding-chip">
+                  <span class="coding-icon">🟢</span> HackerRank
+                </span>
+                <span class="coding-chip">
+                  <span class="coding-icon">⭐</span> CodeChef
+                </span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
+    <section class="section projects-section" id="projects" aria-label="Projects">
+      <div class="container">
+
+        <div class="section-header reveal-up">
+          <p class="section-label">Work</p>
+          <h2 class="section-title">Things I've built</h2>
+          <p class="section-subtitle">Production-grade systems, concurrency control platforms, and AI intelligence engines from my GitHub and hackathons.</p>
+        </div>
+
+        <!-- Featured Project: BizPilot AI -->
+        <article class="project-featured reveal-up" aria-label="Featured project: BizPilot AI">
+          <div class="proj-meta">
+            <span class="proj-num">01</span>
+            <span class="proj-badge">★ Featured Project</span>
+            <div class="proj-tags">
+              <span class="tag">Google Gemini AI</span>
+              <span class="tag">React 18</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Firebase</span>
+              <span class="tag">Firestore</span>
+              <span class="tag">Razorpay</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Vite</span>
+            </div>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">BizPilot AI — AI-Powered MSME Financial Intelligence Platform</h3>
+            <p class="proj-desc">
+              A comprehensive financial intelligence platform featuring financial health analysis, cash-flow forecasting, funding readiness, Credit Passport, and Growth Intelligence reports. Integrates Google Gemini AI for the conversational Business Assistant and Professional-only AI Advisor with Firestore tenant isolation and Razorpay subscriptions. Includes a financial scenario simulation Decision Lab supporting English and Tamil.
+            </p>
+            <div class="proj-links">
+              <a href="https://bizpilot-pi.vercel.app" class="proj-link proj-link-primary ink-link" target="_blank" rel="noopener noreferrer">
+                <span class="live-dot" aria-hidden="true"></span> Live Demo ↗
+              </a>
+              <a href="https://github.com/Manikandan-73/BizPilot" class="proj-link ink-link" target="_blank" rel="noopener noreferrer">
+                GitHub ↗
+              </a>
+            </div>
+          </div>
+          <div class="proj-thumb" aria-label="BizPilot live preview">
+            <div class="proj-thumb-card">
+              <div class="thumb-header">
+                <span class="thumb-chip">Vercel Deploy</span>
+                <span class="thumb-status"><span class="live-dot" aria-hidden="true"></span> Active</span>
+              </div>
+              <div class="thumb-main">
+                <span class="thumb-title">BizPilot AI</span>
+                <span class="thumb-sub">MSME Intelligence & Decision Lab</span>
+              </div>
+              <a href="https://bizpilot-pi.vercel.app" target="_blank" rel="noopener noreferrer" class="thumb-cta">
+                Launch App ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Rows List -->
+        <div class="projects-list">
+
+          <!-- Project 02: PayBuddy -->
+          <article class="project-row reveal-up" aria-label="Project: PayBuddy Digital Wallet">
+            <span class="proj-num">02</span>
+            <div class="proj-row-content">
+              <div class="proj-row-header">
+                <h3 class="proj-row-title">
+                  <a href="https://github.com/Manikandan-73/Pay_buddy" target="_blank" rel="noopener noreferrer" class="ink-link">PayBuddy — Digital Wallet & Payment Gateway</a>
+                </h3>
+              </div>
+              <p class="proj-row-desc">
+                Engineered full-stack P2P wallet utilizing ACID compliance and deterministic row-level locking (<code>SELECT ... FOR UPDATE</code> by wallet ID) for secure, high-concurrency transaction control. Built scalable RESTful APIs with Node.js, Express, MySQL 8, JWT authentication, bcrypt, and database idempotency to safely handle distributed network retries. Containerized with Docker.
+              </p>
+              <div class="proj-row-tags">
+                <span class="tag">Node.js</span>
+                <span class="tag">Express</span>
+                <span class="tag">MySQL 8 (InnoDB)</span>
+                <span class="tag">Row-Level Locking</span>
+                <span class="tag">Idempotency</span>
+                <span class="tag">Docker</span>
+                <span class="tag">JWT</span>
+              </div>
+            </div>
+            <a href="https://github.com/Manikandan-73/Pay_buddy" class="proj-row-link" aria-label="View PayBuddy repository on GitHub" target="_blank" rel="noopener noreferrer">↗</a>
+          </article>
+
+          <!-- Project 03: NIST Data Sanitizer -->
+          <article class="project-row reveal-up" aria-label="Project: NIST Data Sanitization Tool">
+            <span class="proj-num">03</span>
+            <div class="proj-row-content">
+              <div class="proj-row-header">
+                <h3 class="proj-row-title">
+                  <a href="#experience" class="ink-link">NIST SP 800-88 Data Sanitizer & QR Certification</a>
+                </h3>
+              </div>
+              <p class="proj-row-desc">
+                Cross-platform, production-ready storage sanitization engine developed for TRIXATHON '25. Fully compliant with NIST SP 800-88 wiping standards for HDDs, SSDs, and NVMe drives, generating tamper-proof cryptographic QR certificates as verifiable proof of erasure.
+              </p>
+              <div class="proj-row-tags">
+                <span class="tag">NIST SP 800-88</span>
+                <span class="tag">C / Python</span>
+                <span class="tag">Storage Sanitization</span>
+                <span class="tag">QR Cryptography</span>
+                <span class="tag">TRIXATHON '25</span>
+              </div>
+            </div>
+            <a href="#experience" class="proj-row-link" aria-label="View NIST Data Sanitizer project details">↗</a>
+          </article>
+
+          <!-- Project 04: BERC ML Pipeline -->
+          <article class="project-row reveal-up" aria-label="Project: BERC Machine Learning Pipeline">
+            <span class="proj-num">04</span>
+            <div class="proj-row-content">
+              <div class="proj-row-header">
+                <h3 class="proj-row-title">
+                  <a href="https://github.com/Manikandan-73/BERC" target="_blank" rel="noopener noreferrer" class="ink-link">BERC — Business Entity Resolution ML Pipeline</a>
+                </h3>
+              </div>
+              <p class="proj-row-desc">
+                High-performance entity resolution pipeline resolving noisy records across multi-source enterprise datasets. Uses multi-stage blocking (phonetic, prefix, RapidFuzz), pairwise similarity features, and entity-split LightGBM optimized for precision-heavy macro F0.5.
+              </p>
+              <div class="proj-row-tags">
+                <span class="tag">Python</span>
+                <span class="tag">LightGBM</span>
+                <span class="tag">RapidFuzz</span>
+                <span class="tag">Scikit-learn</span>
+                <span class="tag">Pandas</span>
+                <span class="tag">Feature Engineering</span>
+              </div>
+            </div>
+            <a href="https://github.com/Manikandan-73/BERC" class="proj-row-link" aria-label="View BERC repository on GitHub" target="_blank" rel="noopener noreferrer">↗</a>
+          </article>
+
+          <!-- Project 05: Career AI Advisor -->
+          <article class="project-row reveal-up" aria-label="Project: Career AI Advisor">
+            <span class="proj-num">05</span>
+            <div class="proj-row-content">
+              <div class="proj-row-header">
+                <h3 class="proj-row-title">
+                  <a href="https://github.com/Manikandan-73/chatbot" target="_blank" rel="noopener noreferrer" class="ink-link">Career AI — Advisory & Skills Assessment Platform</a>
+                </h3>
+              </div>
+              <p class="proj-row-desc">
+                BIT Hackathon project featuring an AI-driven career advisor chatbot, interactive skill assessment modules, and dynamic learning roadmap generation serving 20+ testers with an 85% career suggestion accuracy rating.
+              </p>
+              <div class="proj-row-tags">
+                <span class="tag">Node.js</span>
+                <span class="tag">Express.js</span>
+                <span class="tag">AI Chat API</span>
+                <span class="tag">Interactive UI</span>
+                <span class="tag">BIT Hackathon</span>
+              </div>
+            </div>
+            <a href="https://github.com/Manikandan-73/chatbot" class="proj-row-link" aria-label="View Career AI repository on GitHub" target="_blank" rel="noopener noreferrer">↗</a>
+          </article>
+
+          <!-- Project 06: Web Scraping & Visualisation -->
+          <article class="project-row reveal-up" aria-label="Project: Web Intelligence Suite">
+            <span class="proj-num">06</span>
+            <div class="proj-row-content">
+              <div class="proj-row-header">
+                <h3 class="proj-row-title">
+                  <a href="https://github.com/Manikandan-73/web-scrapping" target="_blank" rel="noopener noreferrer" class="ink-link">Web Intelligence & Automated Extraction Suite</a>
+                </h3>
+              </div>
+              <p class="proj-row-desc">
+                Automated data extraction system combining headless Selenium for JS-rendered dynamic web applications with high-throughput BeautifulSoup parsing and exploratory visual analytics pipelines.
+              </p>
+              <div class="proj-row-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Selenium</span>
+                <span class="tag">BeautifulSoup</span>
+                <span class="tag">Data Visualisation</span>
+                <span class="tag">Automation</span>
+              </div>
+            </div>
+            <a href="https://github.com/Manikandan-73/web-scrapping" class="proj-row-link" aria-label="View Web Scraping repository on GitHub" target="_blank" rel="noopener noreferrer">↗</a>
+          </article>
+
+        </div>
+
+        <!-- GitHub Profile Banner -->
+        <div class="projects-footer reveal-up">
+          <div class="projects-footer-info">
+            <h4 class="projects-footer-title">Explore more open-source work</h4>
+            <p class="projects-footer-text">Check out code commits, experimental tools, and CLI exercises directly on GitHub.</p>
+          </div>
+          <a href="https://github.com/Manikandan-73?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn-ghost projects-github-btn magnetic">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            <span>View all repositories on GitHub ↗</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ SKILLS ═══════════════════════════ -->
+    <section class="section skills-section" id="skills" aria-label="Skills">
+      <div class="container">
+
+        <div class="section-header reveal-up">
+          <p class="section-label">Toolkit</p>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Core computer science competencies, system architectures, and technical toolsets aligned with my engineering focus.</p>
+        </div>
+
+        <div class="skills-grid">
+
+          <!-- 1. Languages & Core CS -->
+          <div class="skill-group reveal-up">
+            <div class="skill-group-header">
+              <span class="skill-icon" aria-hidden="true">◈</span>
+              <h3 class="skill-category">Languages & Core CS</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="pill pill-highlight">Java</span>
+              <span class="pill pill-highlight">Python</span>
+              <span class="pill pill-highlight">C</span>
+              <span class="pill pill-highlight">JavaScript</span>
+              <span class="pill">TypeScript</span>
+              <span class="pill">Data Structures & Algorithms</span>
+              <span class="pill">OOP</span>
+              <span class="pill">Operating Systems</span>
+              <span class="pill">DBMS</span>
+              <span class="pill">Computer Networks</span>
+              <span class="pill">SQL</span>
+            </div>
+          </div>
+
+          <!-- 2. Concepts & Architecture -->
+          <div class="skill-group reveal-up">
+            <div class="skill-group-header">
+              <span class="skill-icon" aria-hidden="true">◉</span>
+              <h3 class="skill-category">Concepts & Architecture</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="pill pill-highlight">Concurrency</span>
+              <span class="pill pill-highlight">Multithreaded Programming</span>
+              <span class="pill pill-highlight">Software Design</span>
+              <span class="pill">ACID Transactions</span>
+              <span class="pill">Row-Level Locking</span>
+              <span class="pill">Idempotency</span>
+              <span class="pill">Node.js</span>
+              <span class="pill">Express.js</span>
+              <span class="pill">RESTful APIs</span>
+            </div>
+          </div>
+
+          <!-- 3. Systems, Cloud & Tools -->
+          <div class="skill-group reveal-up">
+            <div class="skill-group-header">
+              <span class="skill-icon" aria-hidden="true">◎</span>
+              <h3 class="skill-category">Systems & Tools</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="pill pill-highlight">Git</span>
+              <span class="pill pill-highlight">GitHub</span>
+              <span class="pill pill-highlight">VS Code</span>
+              <span class="pill">MySQL (InnoDB)</span>
+              <span class="pill">Google Gemini AI</span>
+              <span class="pill">Firebase / Firestore</span>
+              <span class="pill">Docker</span>
+              <span class="pill">Razorpay</span>
+              <span class="pill">Linux / Shell</span>
+              <span class="pill">Vercel</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
+    <section class="section contact-section" id="contact" aria-label="Contact">
+      <div class="container">
+
+        <div class="contact-grid">
+
+          <div class="contact-left reveal-up">
+            <p class="section-label">Contact</p>
+            <h2 class="contact-heading">
+              Got an opportunity or project?<br>
+              <em>Let's connect.</em>
+            </h2>
+            <p class="contact-note">
+              Whether discussing internships, multi-threaded system development, AI applications, or algorithmic challenges — I'd love to hear from you.
+            </p>
+            <div class="social-links">
+              <a href="mailto:bmanikandan066@gmail.com" class="social-link" aria-label="Email Manikandan B">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                <span>bmanikandan066@gmail.com</span>
+              </a>
+              <a href="tel:+919840447577" class="social-link" aria-label="Call Manikandan B">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <span>+91 9840447577</span>
+              </a>
+              <a href="https://www.linkedin.com/in/manikandan-baskar-40ba8a327/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                <span>linkedin.com/in/manikandan-baskar ↗</span>
+              </a>
+              <a href="https://github.com/Manikandan-73" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>github.com/Manikandan-73 ↗</span>
+              </a>
+              <div class="social-link location-badge" aria-label="Location">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                <span>Coimbatore, India</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal-up" id="contactForm" aria-label="Contact form" novalidate>
+            <div class="field-group">
+              <label class="field-label" for="name">Name</label>
+              <input class="field-input" type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="email">Email</label>
+              <input class="field-input" type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" required>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="message">Message</label>
+              <textarea class="field-input field-textarea" id="message" name="message" placeholder="Tell me what you're building or what role you have in mind..." rows="5" required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn-primary magnetic form-submit">Send message</button>
+              <a href="mailto:bmanikandan066@gmail.com" class="direct-email-btn" title="Open in default mail client">Or send via email ↗</a>
+            </div>
+            <p class="form-note" id="formStatus" aria-live="polite"></p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">Manikandan B</a>
+        <span class="footer-sub">B.Tech IT · Class of 2028 · KPRIET</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Manikandan-73" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="footer-divider" aria-hidden="true">·</span>
+        <a href="https://www.linkedin.com/in/manikandan-baskar-40ba8a327/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span class="footer-divider" aria-hidden="true">·</span>
+        <a href="mailto:bmanikandan066@gmail.com">Email</a>
+        <span class="footer-divider" aria-hidden="true">·</span>
+        <a href="tel:+919840447577">+91 9840447577</a>
+      </div>
+      <p class="footer-copy">© 2026 Manikandan B. Built with care.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
